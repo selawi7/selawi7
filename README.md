@@ -41,13 +41,3 @@ B.Sc. in Software Engineering · Jordan University of Science and Technology · 
   <img src="https://skillicons.dev/icons?i=js,html,css,react,dart,flutter,php,laravel,dotnet,cs,python,mysql,mongodb,postman,git,vercel&perline=8" alt="JavaScript, HTML, CSS, React, Dart, Flutter, PHP, Laravel, ASP.NET, C#, Python, MySQL, MongoDB, Postman, Git and Vercel" />
 </p>
 
-## GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=selawi7&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Haroun's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selawi7&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Haroun's most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=selawi7&theme=tokyonight&hide_border=true" alt="Haroun's GitHub contribution streak" />
-</p>
